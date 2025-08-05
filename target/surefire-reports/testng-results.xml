@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="5" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-20T18:44:58 IST" name="Suite" finished-at="2025-07-20T18:45:12 IST" duration-ms="14336">
+    <groups>
+      <group name="Purchase">
+        <method signature="PlaceOrderTest.TestData(java.util.HashMap)[pri:0, instance:Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest@43dac38f]" name="TestData" class="Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2025-07-20T18:44:58 IST" name="Error Validations Test" finished-at="2025-07-20T18:44:58 IST" duration-ms="3">
+    </test> <!-- Error Validations Test -->
+    <test started-at="2025-07-20T18:44:58 IST" name="Place Order Test" finished-at="2025-07-20T18:45:12 IST" duration-ms="14336">
+      <class name="Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest">
+        <test-method is-config="true" signature="getLandingPage()[pri:0, instance:Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest@43dac38f]" started-at="2025-07-20T18:44:58 IST" name="getLandingPage" finished-at="2025-07-20T18:45:01 IST" duration-ms="3582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLandingPage -->
+        <test-method signature="TestData(java.util.HashMap)[pri:0, instance:Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest@43dac38f]" started-at="2025-07-20T18:45:01 IST" name="TestData" data-provider="getData" finished-at="2025-07-20T18:45:06 IST" duration-ms="4324" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{myProdName=IPHONE 13 PRO, password=Bsdk@2018, email=anweshabachha@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestData -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest@43dac38f]" started-at="2025-07-20T18:45:06 IST" name="closeDriver" finished-at="2025-07-20T18:45:06 IST" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+        <test-method is-config="true" signature="getLandingPage()[pri:0, instance:Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest@43dac38f]" started-at="2025-07-20T18:45:06 IST" name="getLandingPage" finished-at="2025-07-20T18:45:07 IST" duration-ms="780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getLandingPage -->
+        <test-method signature="TestData(java.util.HashMap)[pri:0, instance:Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest@43dac38f]" started-at="2025-07-20T18:45:07 IST" name="TestData" data-provider="getData" finished-at="2025-07-20T18:45:12 IST" duration-ms="5384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{myProdName=ZARA COAT 3, password=Asdf@123, email=aranya@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestData -->
+        <test-method is-config="true" signature="closeDriver()[pri:0, instance:Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest@43dac38f]" started-at="2025-07-20T18:45:12 IST" name="closeDriver" finished-at="2025-07-20T18:45:12 IST" duration-ms="94" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDriver -->
+      </class> <!-- Aranya_Pvt_Ltd.Test_Cases.PlaceOrderTest -->
+    </test> <!-- Place Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
